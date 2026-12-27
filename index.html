@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk" class="is-loading">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VetLogic</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="/vetlogic-2-prototype/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="module" crossorigin src="/vetlogic-2-prototype/assets/index-B5et7xdZ.js"></script>
+  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/index-BOqXkaNX.css">
+</head>
+<body>
+<!-- the sign draws itself along its own centre line as the paw loads; the hero card behind it is clipped to a small rectangle -->
+<div class="loader" id="loader" role="progressbar" aria-label="Завантаження" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <svg viewBox="368 -4 266 326" fill="none" aria-hidden="true">
+    <clipPath id="sign"><path d="M406.226 198.127C405.889 205.224 408.712 212.009 413.788 216.257C420.185 221.618 429.897 223.016 441.863 220.297C525.542 201.287 533.053 92.5889 533.053 0H568.638C568.638 61.4583 568.638 224.674 449.037 251.868C442.795 253.292 436.709 253.992 430.856 253.992C416.249 253.992 403.17 249.589 392.991 241.068C380.223 230.372 373.075 213.744 373.904 196.599C374.991 173.549 391.204 148.324 424.977 143.947C464.214 138.844 486.279 166.09 509.589 194.916C534.659 225.891 557.735 265.361 628.646 292.27L619.478 317.936C546.391 291.856 510.573 247.595 484.415 215.273C461.468 186.913 449.529 173.42 429.12 176.061C408.712 178.703 406.433 193.647 406.226 198.153V198.127Z"/></clipPath>
+    <path class="loader__ghost" d="M406.226 198.127C405.889 205.224 408.712 212.009 413.788 216.257C420.185 221.618 429.897 223.016 441.863 220.297C525.542 201.287 533.053 92.5889 533.053 0H568.638C568.638 61.4583 568.638 224.674 449.037 251.868C442.795 253.292 436.709 253.992 430.856 253.992C416.249 253.992 403.17 249.589 392.991 241.068C380.223 230.372 373.075 213.744 373.904 196.599C374.991 173.549 391.204 148.324 424.977 143.947C464.214 138.844 486.279 166.09 509.589 194.916C534.659 225.891 557.735 265.361 628.646 292.27L619.478 317.936C546.391 291.856 510.573 247.595 484.415 215.273C461.468 186.913 449.529 173.42 429.12 176.061C408.712 178.703 406.433 193.647 406.226 198.153V198.127Z"/>
+    <g clip-path="url(#sign)"><path class="loader__line" pathLength="1" transform="translate(187.3 -140.4) scale(.5544)"
+      d="M655.76,249.23v4c0,139.57-9.68,387.59-194.73,429.64-118.17,26.85-136.59-125.12-33.47-138.49,117.67-15.26,124.58,175.59,360.13,259.68l8,2.9"/></g>
+  </svg>
+</div>
+<noscript><style>.loader{display:none}.is-loading .hero__card{clip-path:none}.is-loading .hero__card *{opacity:1!important;pointer-events:auto!important}</style></noscript>
+<main class="hero">
+  <section class="hero__card" id="hero">
+    <div class="hero__copy">
+      <h1>Турбота, що починається <br>з розуміння</h1>
+      <p>Сервіс підбирає корм і складає графік обробок індивідуально для вашої тварини — <br>на основі анамнезу, складу раціону та умов утримання.</p>
+      <div class="hero__space" aria-hidden="true"></div>
+    </div>
+
+    <!-- the paw plays in front of the words and behind everything clickable -->
+    <div class="hero__paw" id="paw" aria-hidden="true"></div>
+
+    <header class="hero__head">
+      <div class="hero__side"><button class="pill pill--lang" type="button" aria-label="Мова: українська">UA</button></div>
+      <a class="hero__logo" href="./" aria-label="VetLogic"><img src="/vetlogic-2-prototype/ui/logo.svg" alt=""></a>
+      <div class="hero__side hero__side--end">
+        <a class="pill" href="#cabinet"><span>Мій кабінет</span>
+          <i class="icon icon--user"><img src="/vetlogic-2-prototype/ui/user-ring.svg" alt=""><img src="/vetlogic-2-prototype/ui/user-head.svg" alt=""><img src="/vetlogic-2-prototype/ui/user-body.svg" alt=""></i></a>
+      </div>
+    </header>
+
+    <div class="hero__actions">
+      <a class="btn btn--owner" href="#owner">Я власник</a>
+      <a class="btn btn--vet" href="#vet">Я лікар</a>
+    </div>
+
+    <p class="hero__info">
+      <i class="icon icon--info"><img src="/vetlogic-2-prototype/ui/info-ring.svg" alt=""><img src="/vetlogic-2-prototype/ui/info-stem.svg" alt=""><img src="/vetlogic-2-prototype/ui/info-serif.svg" alt=""><img src="/vetlogic-2-prototype/ui/info-dot.svg" alt=""></i>
+      <span>VetLogic є інформаційним сервісом і не замінюють консультації лікаря.</span>
+    </p>
+  </section>
+</main>
+</body>
+</html>
