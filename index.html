@@ -7,9 +7,15 @@
 <script>/* a reload always starts from the first screen */try{history.scrollRestoration="manual"}catch(e){}scrollTo(0,0)</script>
 <link rel="icon" href="data:,">
 <link rel="preload" href="/vetlogic-2-prototype/fonts/mulish.woff2" as="font" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="/vetlogic-2-prototype/assets/index-BRMx4GOj.js"></script>
-  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/index-DOTWo272.css">
-  <link rel="preload" href="/vetlogic-2-prototype/models/paw-0.bin?v=93293d3f" as="fetch" crossorigin fetchpriority="low">
+  <script type="module" crossorigin src="/vetlogic-2-prototype/assets/index-CCHcw_ee.js"></script>
+  <link rel="modulepreload" crossorigin href="/vetlogic-2-prototype/assets/preload-helper-DCgttDgZ.js">
+  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/preload-helper-Cqi1w8Va.css">
+  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/index-Dzf1HOcU.css">
+  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/own-PxeBqy1b.css">
+  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/ask-BSiVA4xT.css">
+  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/pick-CCYfGH7a.css">
+  <link rel="stylesheet" crossorigin href="/vetlogic-2-prototype/assets/foot-Hxri3g-G.css">
+  <link rel="preload" href="/vetlogic-2-prototype/models/paw-0.bin?v=2a214efb" as="fetch" crossorigin fetchpriority="low">
 </head>
 <body>
 <!-- the sign draws itself along its own centre line as the paw loads; the hero card behind it is clipped to a small rectangle -->
@@ -43,8 +49,8 @@
     </header>
 
     <div class="hero__actions">
-      <a class="btn btn--owner" href="#owner">Я власник</a>
-      <a class="btn btn--vet" href="#vet" aria-label="Я фахівець: ветеринар, грумер, зоопсихолог, кінолог, петситер"><span aria-hidden="true">Я <span class="who" data-who="фахівець,ветеринар,грумер,зоопсихолог,кінолог,петситер">фахівець</span></span></a>
+      <a class="btn btn--owner" href="#owner">Я власник<i class="cta__o" aria-hidden="true"><svg viewBox="0 0 16 13"><path d="M0 6.5h16M9.6 0L16 6.5 9.6 13"/></svg></i></a>
+      <a class="btn btn--vet" href="#vet" aria-label="Я фахівець: ветеринар, грумер, зоопсихолог, кінолог, петситер"><span aria-hidden="true">Я <span class="who" data-who="фахівець,ветеринар,грумер,зоопсихолог,кінолог,петситер">фахівець</span></span><i class="cta__o" aria-hidden="true"><svg viewBox="0 0 16 13"><path d="M0 6.5h16M9.6 0L16 6.5 9.6 13"/></svg></i></a>
     </div>
 
     <p class="hero__info">
@@ -57,107 +63,95 @@
 <section class="crm" id="crm">
   <header class="crm__head">
     <h2>Можливості CRM <br>для фахівців</h2>
-    <div>
-      <p>Ветеринарам, грумерам, кінологам, зоопсихологам і петситерам</p>
-      <a class="crm__cta" href="#vet">Спробувати</a>
-    </div>
+    <p>Ветеринарам, грумерам, кінологам, зоопсихологам і петситерам</p>
   </header>
-  <div class="crm__steps"><div class="crm__stage"><ol class="crm__track">
-    <li class="crm__step" style="--i:0">
-      <div class="crm__text"><div class="crm__no" aria-hidden="true"><b>01</b><span>/06</span></div>
-        <h3>Уся робота в&nbsp;одному кабінеті</h3>
-        <p>Записи, картки пацієнтів, рахунки, оплати, зарплати й бухгалтерія в одному місці, а не в зошитах і таблицях. Працюйте самостійно або командою до 30 людей. Перші 14 днів безкоштовно.</p>
-        <a class="crm__cta" href="#vet">Спробувати</a></div>
-      <div class="crm__pic" aria-hidden="true"></div>
-    </li>
-    <li class="crm__step" style="--i:1">
-      <div class="crm__text"><div class="crm__no" aria-hidden="true"><b>02</b><span>/06</span></div>
-        <h3>Готовий сайт без дизайнера</h3>
-        <p>Оберіть шаблон і змініть фото, кольори й порядок секцій просто на сторінці. Тексти допоможе написати помічник Ґік: розкажіть про свою справу звичайними словами, і він запропонує варіанти.</p>
-        <a class="crm__cta" href="#vet">Спробувати</a></div>
-      <div class="crm__pic" aria-hidden="true"></div>
-    </li>
-    <li class="crm__step" style="--i:2">
-      <div class="crm__text"><div class="crm__no" aria-hidden="true"><b>03</b><span>/06</span></div>
-        <h3>Зв’язок із власником за QR‑кодом</h3>
-        <p>Власник сканує код телефоном, і ваші призначення зберігаються в його кабінеті разом з історією прийомів. Туди ж можна надіслати раціон і графік обробок, а вага улюбленця стає спільною для обох.</p>
-        <a class="crm__cta" href="#vet">Спробувати</a></div>
-      <div class="crm__pic" aria-hidden="true"></div>
-    </li>
-    <li class="crm__step" style="--i:3">
-      <div class="crm__text"><div class="crm__no" aria-hidden="true"><b>04</b><span>/06</span></div>
-        <h3>Довірені лікарі, одна історія хвороби</h3>
-        <p>Ведіть пацієнта разом із колегою: картка та історія у вас спільні, тож нічого не треба переказувати телефоном. Кого показувати, вирішуєте ви: будь‑якого пацієнта можна приховати від довірених лікарів.</p>
-        <a class="crm__cta" href="#vet">Спробувати</a></div>
-      <div class="crm__pic" aria-hidden="true"></div>
-    </li>
-    <li class="crm__step" style="--i:4">
-      <div class="crm__text"><div class="crm__no" aria-hidden="true"><b>05</b><span>/06</span></div>
-        <h3>Автоматичні нагадування власнику</h3>
-        <p>Про запис власник дізнається з листа або SMS, про вакцинацію й контрольний прийом із листа. Дату наступного щеплення програма поставить сама, а лист надішле за 14 днів. Обидві дати можна змінити.</p>
-        <a class="crm__cta" href="#vet">Спробувати</a></div>
-      <div class="crm__pic" aria-hidden="true"></div>
-    </li>
-    <li class="crm__step" style="--i:5">
-      <div class="crm__text"><div class="crm__no" aria-hidden="true"><b>06</b><span>/06</span></div>
-        <h3>Калькулятор раціону для тварин</h3>
-        <p>Повний профіль поживних речовин і велика база продуктів. Видно, чого в раціоні бракує, а чого забагато. Додавайте свої корми й добавки, зберігайте раціон у картці тварини й друкуйте власнику.</p>
-        <a class="crm__cta" href="#vet">Спробувати</a></div>
-      <div class="crm__pic" aria-hidden="true"></div>
-    </li>
-  </ol></div></div>
+  <div class="crm__body">
+    <div class="crm__stage" aria-hidden="true">
+      <svg class="crm__line"><defs><mask id="crm-line" maskUnits="userSpaceOnUse" x="-200" y="-200" width="4000" height="2000"><path class="crm__rail"/></mask><radialGradient id="crm-shade"><stop offset="0" stop-color="#1A4930" stop-opacity=".34"/><stop offset=".45" stop-color="#1A4930" stop-opacity=".17"/><stop offset="1" stop-color="#1A4930" stop-opacity="0"/></radialGradient></defs>
+        <path class="crm__rail"/><g mask="url(#crm-line)"></g></svg>
+      <div class="crm__card"></div>
+      <div class="crm__card"></div>
+      <div class="crm__card"></div>
+      <div class="crm__card"></div>
+      <div class="crm__card"></div>
+      <div class="crm__card"></div>
+    </div>
+    <div class="crm__arrows"><button class="crm__to crm__to--back" type="button" aria-label="Попередня можливість"><svg viewBox="0 0 6.4 13" aria-hidden="true"><path d="M0 0l6.4 6.5L0 13"/></svg></button><button class="crm__to" type="button" aria-label="Наступна можливість"><svg viewBox="0 0 6.4 13" aria-hidden="true"><path d="M0 0l6.4 6.5L0 13"/></svg></button></div>
+    <div class="crm__side crm__side--a">
+      <ol class="crm__heads">
+        <li><h3>Уся робота <br>в&nbsp;одному кабінеті</h3></li>
+        <li><h3>Готовий сайт <br>без&nbsp;дизайнера</h3></li>
+        <li><h3>Зв’язок із&nbsp;власником <br>за&nbsp;QR‑кодом</h3></li>
+        <li><h3>Довірені лікарі, <br>одна історія хвороби</h3></li>
+        <li><h3>Автоматичні <br>нагадування власнику</h3></li>
+        <li><h3>Калькулятор <br>раціону для тварин</h3></li>
+      </ol>
+      <div class="crm__nav" role="group" aria-label="Можливості CRM"><button class="crm__dot" type="button" aria-label="1 з 6"><i></i></button><button class="crm__dot" type="button" aria-label="2 з 6"><i></i></button><button class="crm__dot" type="button" aria-label="3 з 6"><i></i></button><button class="crm__dot" type="button" aria-label="4 з 6"><i></i></button><button class="crm__dot" type="button" aria-label="5 з 6"><i></i></button><button class="crm__dot" type="button" aria-label="6 з 6"><i></i></button></div>
+    </div>
+    <div class="crm__side crm__side--b">
+      <ol class="crm__notes">
+        <li><p>Записи, картки пацієнтів, рахунки, оплати, зарплати й бухгалтерія. Перші 14 днів безкоштовно.</p></li>
+        <li><p>Оберіть шаблон, змініть фото, кольори й секції просто на сторінці. З текстами допоможе помічник Ґік.</p></li>
+        <li><p>Власник сканує код телефоном, і ваші призначення та історія прийомів зберігаються в його кабінеті.</p></li>
+        <li><p>Ведіть пацієнта разом із колегою: картка та історія у вас спільні. Кого показувати, вирішуєте ви.</p></li>
+        <li><p>Про запис власник дізнається з листа або SMS, а про щеплення з листа за 14 днів до дати.</p></li>
+        <li><p>Повний профіль поживних речовин і велика база продуктів. Видно, чого бракує, а чого забагато.</p></li>
+      </ol>
+      <a class="crm__cta" href="#vet">Спробувати <svg viewBox="0 0 16 13" aria-hidden="true"><path d="M0 6.5h16M9.6 0L16 6.5 9.6 13"/></svg><svg class="crm__up" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21" vector-effect="non-scaling-stroke"/></svg></a>
+    </div>
+  </div>
 </section>
 
 <section class="own" id="owners">
   <header class="own__head">
-    <h2>Сервіси для власників тварин</h2>
+    <h2>Сервіси для <br>власників тварин</h2>
     <p>Пошук фахівця та історія хвороби безкоштовні. Підбір корму, раціони й графік росту за підпискою.</p>
   </header>
   <ol class="own__list">
     <li class="own__item is-on">
       <div class="own__row">
         <h3>Потрібний фахівець поруч і на зв’язку</h3>
-        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21"/></svg>
-        <div class="own__txt"><div><p>Знайдіть лікаря, грумера, кінолога, зоопсихолога чи петситера у своєму місті або фахівця, який консультує онлайн. У картці видно напрями, досвід, освіту, адресу й те, з якими тваринами він працює. Напишіть йому просто звідти або запишіться онлайн: оберіть послугу, день і вільний час, а підтвердження прийде на пошту. Якщо прийом не терміновий, можна спершу порівняти кількох фахівців.</p></div></div>
+        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21" vector-effect="non-scaling-stroke"/></svg>
+        <div class="own__txt"><div><p>Знайдіть лікаря, грумера, кінолога, зоопсихолога чи петситера у своєму місті або онлайн. У картці видно досвід, освіту й адресу. Напишіть фахівцеві або запишіться на вільний час, підтвердження прийде на пошту.</p></div></div>
         <a class="own__link" href="#" aria-label="Потрібний фахівець поруч і на зв’язку"></a>
       </div>
-      <div class="own__pic"><img src="/vetlogic-2-prototype/services/1-720.webp" srcset="/vetlogic-2-prototype/services/1-720.webp 720w, /vetlogic-2-prototype/services/1-1380.webp 1380w" sizes="(max-width:760px) 88vw, (max-width:1100px) 41vw, 35vw" alt="" loading="lazy" decoding="async"></div>
+      <div class="own__pic"><img src="/vetlogic-2-prototype/services/1-720.webp" srcset="/vetlogic-2-prototype/services/1-720.webp 720w, /vetlogic-2-prototype/services/1-1380.webp 1380w" sizes="(max-width:760px) 83vw, (max-width:1100px) 38vw, 35vw" alt="" loading="lazy" decoding="async"></div>
     </li>
     <li class="own__item">
       <div class="own__row">
         <h3>Історія хвороби улюбленця завжди під рукою</h3>
-        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21"/></svg>
-        <div class="own__txt"><div><p>Прийоми, призначення, вакцинації, аналізи й виписки лежать в одній картці, а не в паперах і чатах. Підключіться до свого лікаря за QR-кодом, і завершені прийоми з’являтимуться в ній самі. Те, що було в іншій клініці, додайте власноруч: фото, документ або кілька слів. Відкрийте історію потрібному фахівцеві, коли йдете на прийом. Закрити доступ ви зможете в кабінеті, коли захочете.</p></div></div>
+        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21" vector-effect="non-scaling-stroke"/></svg>
+        <div class="own__txt"><div><p>Прийоми, призначення, вакцинації й аналізи лежать в одній картці. Підключіться до лікаря за QR-кодом, і завершені прийоми з’являтимуться самі. Доступ фахівцеві відкриваєте й закриваєте ви.</p></div></div>
         <a class="own__link" href="#" aria-label="Історія хвороби улюбленця завжди під рукою"></a>
       </div>
-      <div class="own__pic"><img src="/vetlogic-2-prototype/services/2-720.webp" srcset="/vetlogic-2-prototype/services/2-720.webp 720w, /vetlogic-2-prototype/services/2-1380.webp 1380w" sizes="(max-width:760px) 88vw, (max-width:1100px) 41vw, 35vw" alt="" loading="lazy" decoding="async"></div>
+      <div class="own__pic"><img src="/vetlogic-2-prototype/services/2-720.webp" srcset="/vetlogic-2-prototype/services/2-720.webp 720w, /vetlogic-2-prototype/services/2-1380.webp 1380w" sizes="(max-width:760px) 83vw, (max-width:1100px) 38vw, 35vw" alt="" loading="lazy" decoding="async"></div>
     </li>
     <li class="own__item">
       <div class="own__row">
         <h3>ШІ-помічник із нагадуваннями</h3>
-        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21"/></svg>
-        <div class="own__txt"><div><p>Складе графік прийому ліків за призначенням вашого лікаря: розкладе їх по годинах і нагадає про кожен прийом, щоб ви нічого не пропустили. Нагадування приходять на пошту або в Telegram, а дані ліки ви просто позначаєте в розкладі. І завжди підкаже, як краще користуватися сервісом: запитайте звичайними словами, і він покаже потрібну сторінку. Діагнозів не ставить, це справа лікаря.</p></div></div>
+        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21" vector-effect="non-scaling-stroke"/></svg>
+        <div class="own__txt"><div><p>Складе графік прийому ліків за призначенням лікаря й нагадає про кожен прийом на пошту або в Telegram. Підкаже, як користуватися сервісом. Діагнозів не ставить, це справа лікаря.</p></div></div>
         <a class="own__link" href="#" aria-label="ШІ-помічник із нагадуваннями"></a>
       </div>
-      <div class="own__pic"><img src="/vetlogic-2-prototype/services/3-720.webp" srcset="/vetlogic-2-prototype/services/3-720.webp 720w, /vetlogic-2-prototype/services/3-1380.webp 1380w" sizes="(max-width:760px) 88vw, (max-width:1100px) 41vw, 35vw" alt="" loading="lazy" decoding="async"></div>
+      <div class="own__pic"><img src="/vetlogic-2-prototype/services/3-720.webp" srcset="/vetlogic-2-prototype/services/3-720.webp 720w, /vetlogic-2-prototype/services/3-1380.webp 1380w" sizes="(max-width:760px) 83vw, (max-width:1100px) 38vw, 35vw" alt="" loading="lazy" decoding="async"></div>
     </li>
     <li class="own__item">
       <div class="own__row">
         <h3>Підбір харчування</h3>
-        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21"/></svg>
-        <div class="own__txt"><div><p>Підберемо промисловий корм або натуральний раціон і порцію саме для вашого улюбленця: за його вагою, віком і активністю. Окремі розрахунки є для цуценят і кошенят, для вагітних і лактуючих тварин. У домашньому раціоні видно, яких поживних речовин бракує, а яких забагато. Допоможемо стежити за ростом і вагою, щоб вчасно помітити зміни й переглянути порцію.</p></div></div>
+        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21" vector-effect="non-scaling-stroke"/></svg>
+        <div class="own__txt"><div><p>Підберемо корм або натуральний раціон і порцію за вагою, віком і активністю улюбленця. Є окремі розрахунки для цуценят, кошенят, вагітних і лактуючих тварин. Видно, яких речовин бракує, а яких забагато.</p></div></div>
         <a class="own__link" href="#" aria-label="Підбір харчування"></a>
       </div>
-      <div class="own__pic"><img src="/vetlogic-2-prototype/services/4-720.webp" srcset="/vetlogic-2-prototype/services/4-720.webp 720w, /vetlogic-2-prototype/services/4-1380.webp 1380w" sizes="(max-width:760px) 88vw, (max-width:1100px) 41vw, 35vw" alt="" loading="lazy" decoding="async"></div>
+      <div class="own__pic"><img src="/vetlogic-2-prototype/services/4-720.webp" srcset="/vetlogic-2-prototype/services/4-720.webp 720w, /vetlogic-2-prototype/services/4-1380.webp 1380w" sizes="(max-width:760px) 83vw, (max-width:1100px) 38vw, 35vw" alt="" loading="lazy" decoding="async"></div>
     </li>
     <li class="own__item">
       <div class="own__row">
         <h3>Графік росту</h3>
-        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21"/></svg>
-        <div class="own__txt"><div><p>Стежте, як росте ваш улюбленець, щоб нічого не пропустити. Записуйте вагу, а крива росту покаже, як цуценя набирає її порівняно з типовими собаками свого розміру, і приблизну вагу в дорослому віці. Зважування можете додавати і ви, і ваш лікар: список у вас спільний. Діліться графіком із фахівцем, щоб правильно його зрозуміти, адже прогноз не замінює огляду.</p></div></div>
+        <svg class="own__go" width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M1 25 25 1M4 1h21v21" vector-effect="non-scaling-stroke"/></svg>
+        <div class="own__txt"><div><p>Записуйте вагу, а крива росту порівняє цуценя з типовими собаками його розміру й покаже приблизну вагу в дорослому віці. Зважування додаєте і ви, і лікар. Прогноз не замінює огляду.</p></div></div>
         <a class="own__link" href="#" aria-label="Графік росту"></a>
       </div>
-      <div class="own__pic"><img src="/vetlogic-2-prototype/services/5-720.webp" srcset="/vetlogic-2-prototype/services/5-720.webp 720w, /vetlogic-2-prototype/services/5-1380.webp 1380w" sizes="(max-width:760px) 88vw, (max-width:1100px) 41vw, 35vw" alt="" loading="lazy" decoding="async"></div>
+      <div class="own__pic"><img src="/vetlogic-2-prototype/services/5-720.webp" srcset="/vetlogic-2-prototype/services/5-720.webp 720w, /vetlogic-2-prototype/services/5-1380.webp 1380w" sizes="(max-width:760px) 83vw, (max-width:1100px) 38vw, 35vw" alt="" loading="lazy" decoding="async"></div>
     </li>
   </ol>
 </section>
@@ -165,7 +159,7 @@
 <section class="ask" id="ask">
   <h2>Ґік підкаже на кожному кроці</h2>
   <p>Запитайте ШІ-помічника, що вміє VetLogic і з чого почати</p>
-  <button class="go" type="button">Дізнатись відповідь <svg width="17" height="14" viewBox="0 0 17 14" aria-hidden="true"><path d="M16 6.92H0M9.6.42l6.4 6.5-6.4 6.5"/></svg></button>
+  <button class="go" type="button">Дізнатись відповідь <i class="cta__o" aria-hidden="true"><svg viewBox="0 0 16 13"><path d="M0 6.5h16M9.6 0L16 6.5 9.6 13"/></svg></i></button>
   <div class="ask__tags" aria-hidden="true"></div>
   <canvas class="ask__cat" aria-hidden="true"></canvas>
 </section>
@@ -176,17 +170,16 @@
     <p>Готові шаблони для клінік, грумерів, кінологів і зоопсихологів</p>
   </header>
   <div class="pick__stage" tabindex="0" role="group" aria-label="Шаблони сайтів, гортайте стрілками"></div>
-  <a class="go" href="#">Обрати сайт <svg width="17" height="14" viewBox="0 0 17 14" aria-hidden="true"><path d="M16 6.92H0M9.6.42l6.4 6.5-6.4 6.5"/></svg></a>
+  <a class="go" href="#">Обрати сайт <i class="cta__o" aria-hidden="true"><svg viewBox="0 0 16 13"><path d="M0 6.5h16M9.6 0L16 6.5 9.6 13"/></svg></i></a>
 </section>
 <footer class="foot">
-  <div class="foot__mail"><p class="foot__cap">Наш e-mail:</p><a class="foot__pill" href="mailto:info@vetlogic.pro">info@vetlogic.pro</a></div>
+  <div class="foot__mail"><h2>Залишились питання? <br>Напишіть нам.</h2><button class="foot__write" type="button" aria-haspopup="dialog">Написати<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 .78A9.22 9.22 0 0 0 2.18 14.88L.78 19.22l4.34-1.4A9.22 9.22 0 1 0 10 .78Z"/><circle cx="6.09" cy="10" r=".98"/><circle cx="10" cy="10" r=".98"/><circle cx="13.91" cy="10" r=".98"/></svg></button></div>
   <nav class="foot__serv" aria-label="Сервіси"><p class="foot__cap">Сервіси:</p>
     <a href="/vets">Пошук фахівців</a><a href="/app/food">Підбір корму</a><a href="/app/food-ration">Конструктор раціону</a><a href="/app/my">Графік росту цуценяти</a><a href="/app/food-puppy">Корм для цуценят та кошенят</a><a href="/app/food-lakt">Корм для вагітних та лактуючих</a></nav>
   <nav class="foot__info" aria-label="Корисна інформація"><p class="foot__cap">Корисна інформація:</p>
     <a href="/polityka/subscription">Підписка</a><a href="/polityka/terms">Публічна оферта</a><a href="/polityka/privacy">Політика конфіденційності</a><a href="/polityka/cookies">Політика cookies</a></nav>
   <div class="foot__law"><p>© 2026 VetLogic.</p><p>Використання матеріалів цього сайту можливе тільки <br>за умови попередньої письмової згоди «VetLogic».</p></div>
-  <div class="foot__soc"><p class="foot__cap">Ми в соцмережах:</p><div>
-    <a href="https://www.youtube.com/@vetlogic_pro" target="_blank" rel="noopener" aria-label="YouTube"><img src="/vetlogic-2-prototype/ui/soc-youtube.svg" alt="" width="24" height="17"></a><a href="https://www.instagram.com/viktoriia.vetlogic/" target="_blank" rel="noopener" aria-label="Instagram"><img src="/vetlogic-2-prototype/ui/soc-instagram.svg" alt="" width="24" height="24"></a><a href="https://t.me/dzhevaga_vet" target="_blank" rel="noopener" aria-label="Telegram"><img src="/vetlogic-2-prototype/ui/soc-telegram.svg" alt="" width="24" height="20"></a><a href="https://www.threads.com/@vetlogic.pro" target="_blank" rel="noopener" aria-label="Threads"><img src="/vetlogic-2-prototype/ui/soc-threads.svg" alt="" width="21" height="24"></a></div></div>
+  <div class="foot__soc"><p class="foot__cap">Ми в Інстаграмі:</p><a class="foot__pill" href="https://www.instagram.com/viktoriia.vetlogic/" target="_blank" rel="noopener"><img src="/vetlogic-2-prototype/ui/soc-instagram.svg" alt="" width="24" height="24">Ми в Instagram</a></div>
   <img class="foot__logo" src="/vetlogic-2-prototype/ui/logo-foot.svg" alt="VetLogic" width="1164" height="356">
   <a class="foot__by" href="https://dzhevaha.design/ua/home" target="_blank" rel="noopener">Розробка Dzhevaha Design</a>
 </footer>

@@ -133,6 +133,8 @@ void main(){
     } else if (s === 'answer') {
       g.y = a < 260 ? .75 : a < 520 ? -.15 : a < 780 ? .55 : .1; g.perk = .1; if (a > 1000 && a < 2300) g.lid = .97; if (a > 3600) c.api.set(c.rest);
     } else if (s === 'sorry') { g.x = -.25; g.y = .9; g.el = -.34; g.er = .34; g.perk = -.2; g.lid = .35; g.tilt = -.07; if (a > 3800) c.api.set(c.rest); }
+const nap = g.lid > .9 && s === 'idle' && !g.peek;                      // the page draws the letters of his purring while he dozes
+    if (nap !== c.nap) { c.nap = nap; c.api.node.classList.toggle('is-dozing', nap); }
     return g;
   };
   const step = (c, t, dt) => {
